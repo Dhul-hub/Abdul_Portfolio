@@ -164,15 +164,20 @@ section {
 
 /* CONTACT */
 #contact {
-    background: #020617;
+    padding: 40px 20px;  /* reduced from 60px */
     text-align: center;
+}
+
+#contact p {
+    margin: 5px 0;   /* reduces spacing between lines */
 }
 
 /* FOOTER */
 footer {
     text-align: center;
-    padding: 20px;
+    padding: 10px 20px;   /* reduced from 20px */
     background: #020617;
+    font-size: 0.9rem;    /* slightly smaller text */
 }
 
 /* MODAL */
@@ -202,4 +207,42 @@ footer {
     float: right;
     font-size: 25px;
     cursor: pointer;
+}
+/* ABOUT SECTION */
+.about-section {
+    text-align: center;
+}
+
+.about-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: 0 auto 30px;
+    line-height: 1.6;
+    color: #cbd5f5;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.skills span {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.skills span:hover {
+    background: #38bdf8;
+    color: black;
+    transform: scale(1.05);
 }
