@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Data Portfolio</title>
+
+<!-- LINK TO CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="nav-container">
+        <h2 class="logo">Abdul</h2>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="socials">
+            <a href="https://github.com/Dhul-hub" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/adoke-abdulfatai-945286336?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>Adoke Abdulfatai Onoruoyiza</h1>
+    <p>Data Analyst | Data Scientist</p>
+
+    <a href="#projects" class="btn">View My Work</a>
+
+    <a href="cv/ABDULFAT'H CV.pdf" download class="btn secondary">
+        Download CV
+    </a>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="container">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="card">
+                <img src="images/excel.png" alt="Excel Dashboard">
+                <h3>Excel Sales Dashboard</h3>
+                <p>Analyzed sales performance using Excel dashboards.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/powerbi.png" alt="Power BI Dashboard">
+                <h3>Power BI Dashboard</h3>
+                <p>Built interactive business intelligence reports.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/python.png" alt="Python Analysis">
+                <h3>Python Data Analysis</h3>
+                <p>Performed data cleaning and visualization with Python.</p>
+            </div>
+
+            <div class="card">
+                <img src="images/fraud.png" alt="Fraud System">
+                <h3>Biometric Anti-Fraud System (BAFSP)</h3>
+                <p>
+                    Designed a system to detect and prevent fraud using facial recognition 
+                    and identity verification (NIN/BVN).
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:dhulfiqarusman@gmail.com">dhulfiqarusman@gmail.com</a></p>
+    <p>Phone: <a href="tel:+2349033201144">+2349033201144</a></p>
+    <p>GitHub: <a href="https://github.com/Dhul-hub">https://github.com/Dhul-hub</a></p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Adoke Abdulfatai</p>
+</footer>
+
+<!-- MODAL -->
+<div id="projectModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+    </div>
+</div>
+
+<!-- JAVASCRIPT -->
+<script>
+const cards = document.querySelectorAll(".card");
+const modal = document.getElementById("projectModal");
+const title = document.getElementById("modalTitle");
+const desc = document.getElementById("modalDesc");
+const closeBtn = document.querySelector(".close");
+
+cards.forEach(card => {
+    card.addEventListener("click", () => {
+        title.innerText = card.querySelector("h3").innerText;
+        desc.innerText = card.querySelector("p").innerText;
+        modal.style.display = "block";
+    });
+});
+
+closeBtn.onclick = () => modal.style.display = "none";
+
+window.onclick = (e) => {
+    if (e.target == modal) {
+        modal.style.display = "none";
+    }
+};
+</script>
+
+</body>
+</html>
